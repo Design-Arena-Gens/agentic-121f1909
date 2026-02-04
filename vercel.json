@@ -1,0 +1,11 @@
+{
+  "buildCommand": "npm install && npx ng build",
+  "outputDirectory": "dist/trading-dashboard",
+  "framework": null,
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
